@@ -9,170 +9,297 @@
 </head>
 
 <body>
-    <header class="site-header">
-        <div class="site-header__inner">
-            <a class="site-header__brand" href="index.html">ひだまりパン</a>
-            <nav class="site-nav" aria-label="メインナビゲーション">
-                <a class="site-nav__link site-nav__link--current" href="index.html">トップ</a>
-                <a class="site-nav__link" href="index.html#products">人気のパン</a>
-                <a class="site-nav__link" href="about.html">お店について</a>
-                <a class="site-nav__link site-nav__link--cta" href="index.html#contact">ご予約</a>
-            </nav>
-        </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="index.html" class="header__logo">ひだまりパン</a>
+
+        <nav class="nav">
+            <a href="index.html" class="nav__link nav__link--current">トップ</a>
+            <a href="#bread" class="nav__link">人気のパン</a>
+            <a href="about.html" class="nav__link">お店について</a>
+            <a href="#contact" class="nav__button">ご予約</a>
+        </nav>
     </header>
 
     <main>
+
+        <!-- HERO -->
         <section class="hero">
+
             <div class="hero__content">
-                <h1 class="hero__title">焼きたての、いい匂いを。</h1>
-                <p class="hero__lead">毎朝6時から焼いています。駅から歩いて2分の、小さなパン屋です。</p>
-                <a class="hero__button" href="#contact">予約する</a>
+                <p class="hero__subtitle">
+                    焼きたてのパンを毎日お届け
+                </p>
+
+                <h1 class="hero__title">
+                    ひだまりパンへようこそ
+                </h1>
+
+                <p class="hero__text">
+                    毎日の食卓に、焼きたてのおいしさと幸せを。
+                    心を込めてパンを作っています。
+                </p>
+
+                <a href="#contact" class="hero__button">
+                    予約する
+                </a>
             </div>
-            <div class="hero__visual" aria-hidden="true"></div>
+
+            <div class="hero__visual">
+                <p class="hero__visual-text">
+                    おいしいパンで笑顔に
+                </p>
+            </div>
+
         </section>
 
-        <section class="section" id="products">
-            <h2 class="section__title">人気のパン</h2>
-            <div class="product-list">
-                <article class="product-card">
-                    <h3 class="product-card__name">塩バターロール</h3>
-                    <p class="product-card__desc">外はカリッと、中はふんわり。</p>
-                    <p class="product-card__price">¥180</p>
+
+        <!-- POPULAR BREAD -->
+        <section class="bread" id="bread">
+
+            <h2 class="bread__title">人気のパン</h2>
+
+            <div class="bread__list">
+
+                <article class="bread__card">
+                    <h3 class="bread__name">塩バターロール</h3>
+                    <p class="bread__description">
+                        外はサクサク、中はふんわり。
+                    </p>
+                    <p class="bread__price">¥180</p>
                 </article>
 
-                <article class="product-card product-card--featured">
-                    <span class="product-card__badge">人気</span>
-                    <h3 class="product-card__name">クロワッサン</h3>
-                    <p class="product-card__desc">バターの香りがひろがる、サクサク生地。</p>
-                    <p class="product-card__price">¥220</p>
+                <article class="bread__card bread__card--popular">
+                    <span class="bread__badge">人気</span>
+                    <h3 class="bread__name">クロワッサン</h3>
+                    <p class="bread__description">
+                        バターの香り豊かなサクサクのパン。
+                    </p>
+                    <p class="bread__price">¥250</p>
                 </article>
 
-                <article class="product-card">
-                    <h3 class="product-card__name">あんぱん</h3>
-                    <p class="product-card__desc">自家製のこしあんを、たっぷりと。</p>
-                    <p class="product-card__price">¥200</p>
+                <article class="bread__card">
+                    <h3 class="bread__name">メロンパン</h3>
+                    <p class="bread__description">
+                        甘くてふんわりした人気のパン。
+                    </p>
+                    <p class="bread__price">¥200</p>
                 </article>
+
             </div>
         </section>
 
-        <section class="section">
-            <h2 class="section__title">お客様の声</h2>
-            <div class="voice-list">
-                <article class="voice-card">
-                    <p class="voice-card__text">朝の通勤前に寄るのが日課です。塩バターロールは毎日でも食べたい。</p>
-                    <p class="voice-card__author">30代・会社員</p>
+
+        <!-- CUSTOMER VOICES -->
+        <section class="voices">
+
+            <h2 class="voices__title">お客様の声</h2>
+
+            <div class="voices__list">
+
+                <article class="voices__card">
+                    <p class="voices__text">
+                        とてもおいしいパンで、毎日食べたくなります。
+                    </p>
+                    <p class="voices__author">30代 女性</p>
                 </article>
 
-                <article class="voice-card">
-                    <p class="voice-card__text">パン教室がとても丁寧で、家でも焼けるようになりました。</p>
-                    <p class="voice-card__author">60代・主婦</p>
+                <article class="voices__card">
+                    <p class="voices__text">
+                        焼きたての香りがとても好きです。
+                    </p>
+                    <p class="voices__author">40代 男性</p>
                 </article>
 
-                <article class="voice-card">
-                    <p class="voice-card__text">あんぱんのこしあんが甘すぎなくて、ちょうどいいです。</p>
-                    <p class="voice-card__author">20代・学生</p>
+                <article class="voices__card">
+                    <p class="voices__text">
+                        お店の雰囲気が温かくて素敵です。
+                    </p>
+                    <p class="voices__author">20代 女性</p>
                 </article>
+
             </div>
         </section>
 
-        <div class="info-columns">
-            <section class="info-column">
-                <h2 class="section__title">お知らせ</h2>
-                <div class="news-list">
-                    <article class="news-item">
-                        <time class="news-item__date" datetime="2026-11-20">2026.11.20</time>
-                        <p class="news-item__title">年末年始の営業日のお知らせ</p>
+
+        <!-- NEWS AND FAQ -->
+        <div class="news-faq">
+
+            <!-- NEWS -->
+            <section class="news">
+
+                <h2 class="news__title">お知らせ</h2>
+
+                <div class="news__list">
+
+                    <article class="news__item">
+                        <time class="news__date" datetime="2026-11-20">
+                            2026.11.20
+                        </time>
+                        <p class="news__text">
+                            新しいパンが登場しました。
+                        </p>
                     </article>
 
-                    <article class="news-item">
-                        <time class="news-item__date" datetime="2026-11-03">2026.11.03</time>
-                        <p class="news-item__title">冬季限定のシュトーレンをはじめました。</p>
+                    <article class="news__item">
+                        <time class="news__date" datetime="2026-11-15">
+                            2026.11.15
+                        </time>
+                        <p class="news__text">
+                            パン教室の参加者を募集しています。
+                        </p>
                     </article>
 
-                    <article class="news-item">
-                        <time class="news-item__date" datetime="2026-10-01">2026.10.01</time>
-                        <p class="news-item__title">パン教室の11月の予約を受け付けています。</p>
+                    <article class="news__item">
+                        <time class="news__date" datetime="2026-11-01">
+                            2026.11.01
+                        </time>
+                        <p class="news__text">
+                            ホームページを公開しました。
+                        </p>
                     </article>
+
                 </div>
             </section>
 
-            <section class="info-column">
-                <h2 class="section__title">よくある質問</h2>
-                <div class="faq-list">
-                    <details class="faq-item">
-                        <summary class="faq-item__question">予約なしでも買えますか？</summary>
-                        <p class="faq-item__answer">はい、店頭でそのまま買えます。取り置きは前日までにご予約ください。</p>
+
+            <!-- FAQ -->
+            <section class="faq">
+
+                <h2 class="faq__title">よくある質問</h2>
+
+                <div class="faq__list">
+
+                    <details class="faq__item">
+                        <summary class="faq__question">
+                            営業時間を教えてください。
+                        </summary>
+                        <p class="faq__answer">
+                            営業時間は店舗情報をご確認ください。
+                        </p>
                     </details>
 
-                    <details class="faq-item">
-                        <summary class="faq-item__question">パン教室は手ぶらで行けますか？</summary>
-                        <p class="faq-item__answer">エプロンだけお持ちください。道具と材料はこちらで用意します。</p>
+                    <details class="faq__item">
+                        <summary class="faq__question">
+                            パンの予約はできますか？
+                        </summary>
+                        <p class="faq__answer">
+                            ご予約フォームからお問い合わせください。
+                        </p>
                     </details>
 
-                    <details class="faq-item">
-                        <summary class="faq-item__question">駐車場はありますか？</summary>
-                        <p class="faq-item__answer">ありません。近くのコインパーキングをご利用ください。</p>
+                    <details class="faq__item">
+                        <summary class="faq__question">
+                            パン教室はありますか？
+                        </summary>
+                        <p class="faq__answer">
+                            パン教室についてはお問い合わせください。
+                        </p>
                     </details>
+
                 </div>
             </section>
+
         </div>
 
-        <section class="section" id="contact">
-            <h2 class="section__title">ご予約・お問い合わせ</h2>
-            <form class="contact-form" action="#" method="post">
-                <div class="form-field">
-                    <label class="form-field__label" for="name">お名前</label>
-                    <input class="form-field__input" id="name" name="name" type="text">
+
+        <!-- CONTACT -->
+        <section class="contact" id="contact">
+
+            <h2 class="contact__title">
+                ご予約・お問い合わせ
+            </h2>
+
+            <form class="contact__form">
+
+                <div class="contact__field">
+                    <label class="contact__label" for="name">
+                        お名前
+                    </label>
+                    <input class="contact__input" type="text" id="name" name="name" required>
                 </div>
 
-                <div class="form-field">
-                    <label class="form-field__label" for="email">メールアドレス</label>
-                    <input class="form-field__input" id="email" name="email" type="email">
+                <div class="contact__field">
+                    <label class="contact__label" for="email">
+                        メールアドレス
+                    </label>
+                    <input class="contact__input" type="email" id="email" name="email" required>
                 </div>
 
-                <div class="form-field">
-                    <label class="form-field__label" for="purpose">ご用件</label>
-                    <select class="form-field__input" id="purpose" name="purpose">
+                <div class="contact__field">
+                    <label class="contact__label" for="purpose">
+                        ご用件
+                    </label>
+
+                    <select class="contact__select" id="purpose" name="purpose" required>
+                        <option value="">選択してください</option>
                         <option value="パンの取り置き">パンの取り置き</option>
                         <option value="パン教室">パン教室</option>
                         <option value="その他">その他</option>
                     </select>
                 </div>
 
-                <div class="form-field">
-                    <label class="form-field__label" for="message">メッセージ</label>
-                    <textarea class="form-field__input" id="message" name="message" rows="5"></textarea>
+                <div class="contact__field">
+                    <label class="contact__label" for="message">
+                        メッセージ
+                    </label>
+                    <textarea class="contact__textarea" id="message" name="message" required></textarea>
                 </div>
 
-                <button class="contact-form__submit" type="submit">送信する</button>
+                <button class="contact__button" type="submit">
+                    送信する
+                </button>
+
             </form>
         </section>
+
     </main>
 
-    <footer class="site-footer">
-        <div class="site-footer__grid">
-            <div class="site-footer__col">
-                <p class="site-footer__brand">ひだまりパン</p>
-                <p class="site-footer__text">東京都ひだまり市1-2-3</p>
-                <p class="site-footer__text">ひだまり駅 東口から徒歩2分</p>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer__content">
+
+            <!-- COLUMN 1: SHOP NAME -->
+            <div class="footer__shop">
+                <h2 class="footer__logo">
+                    ひだまりパン
+                </h2>
             </div>
 
-            <div class="site-footer__col">
-                <p class="site-footer__heading">営業案内</p>
-                <p class="site-footer__text">営業時間 7:00〜18:00（月曜定休）</p>
+
+            <!-- COLUMN 2: SHOP INFORMATION -->
+            <div class="footer__info">
+                <p>住所：[Briefの住所]</p>
+                <p>最寄り駅：[Briefの駅名]</p>
+                <p>営業時間：[Briefの営業時間]</p>
+                <p>定休日：[Briefの定休日]</p>
             </div>
 
-            <div class="site-footer__col">
-                <p class="site-footer__heading">ページ案内</p>
-                <div class="site-footer__links">
-                    <a class="site-footer__link" href="index.html">トップ</a>
-                    <a class="site-footer__link" href="about.html">お店について</a>
-                </div>
+
+            <!-- COLUMN 3: LINKS -->
+            <div class="footer__links">
+                <a class="footer__link" href="index.html">
+                    トップ
+                </a>
+
+                <a class="footer__link" href="about.html">
+                    お店について
+                </a>
             </div>
+
         </div>
 
-        <p class="site-footer__copy">© 2026 ひだまりパン</p>
+
+        <!-- COPYRIGHT -->
+        <p class="footer__copyright">
+            © 2026 ひだまりパン
+        </p>
+
     </footer>
+
 </body>
 
 </html>
